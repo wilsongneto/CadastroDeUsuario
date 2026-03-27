@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Usuários</title>
+    <style>
+        body {
+            background-color: #7e7ee4;
+            font-family: sans-serif;
+            margin: 0;
+            text-align: center;
+        }
+        div {
+            margin-bottom: 15px;
+        }
+        label {
+            display: inline-block;
+            width: 150px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Cadastro completo de usuários</h2>
+    <form action="">
+        <div>
+            <label for="nome">Nome: </label>
+            <input type="text" name="nome" id="nome" placeholder="Digite seu nome">
+        </div>
+
+        <div>
+            <label for="email">E-mail: </label>
+            <input type="email" name="email" id="email" placeholder="Digite seu e-mail" required>
+        </div>
+
+        <div>
+            <label for="senha">Senha: </label>
+            <input type="password" name="senha" id="senha" placeholder="Digite sua senha">
+        </div>
+        <div>
+            <label for="tel">Telefone: </label>
+            <input type="tel" name="tel" id="tel" placeholder="(44)98888-8888">
+        </div>
+
+        <div>
+            <label for="nasc">Data de Nascimento:</label>
+            <input type="date" name="nasc" id="nasc">
+        </div>
+
+        <div>
+            <label>Gênero</label>
+            <input type="radio" name="genero" id="fem" value="feminino">
+            <label for="fem">Feminino</label>
+            <input type="radio" name="genero" id="mas" value="masculino">
+            <label for="fem">Masculino</label>
+        </div>
+
+        <button type="submit">Cadastrar</button>
+        
+    </form>
+</body>
+</html>
